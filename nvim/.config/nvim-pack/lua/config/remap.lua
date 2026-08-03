@@ -18,4 +18,4 @@ vim.keymap.set('n', '<leader>p', '<C-^>', { desc = 'Jump to previous buffer' })
 
 -- split vertical and horizontal
 vim.keymap.set('n', '<leader>sv', '<cmd>vsplit<CR>', { desc = 'vertical split' })
-vim.keymap.set('n', '<leader>sh', '<cmd>hsplit<CR>', { desc = 'horizontal split' })
+vim.keymap.set('n', '<leader>sh', '<cmd>split<CR>', { desc = 'horizontal split' })

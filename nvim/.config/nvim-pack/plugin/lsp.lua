@@ -3,7 +3,8 @@ vim.lsp.enable({
   "ols",
   "gopls",
   "pyright",
-  "ruff"
+  "ruff",
+  "clangd"
 })
 
 vim.api.nvim_create_autocmd('LspAttach', {
