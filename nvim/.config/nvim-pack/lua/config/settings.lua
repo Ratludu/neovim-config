@@ -58,3 +58,4 @@ end)
 
 -- Lsp
 vim.o.completeopt = "menuone,noselect,popup,fuzzy"
+vim.diagnostic.config({ virtual_text = true })
