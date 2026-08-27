@@ -19,3 +19,11 @@ vim.keymap.set('n', '<leader>p', '<C-^>', { desc = 'Jump to previous buffer' })
 -- split vertical and horizontal
 vim.keymap.set('n', '<leader>sv', '<cmd>vsplit<CR>', { desc = 'vertical split' })
 vim.keymap.set('n', '<leader>sh', '<cmd>split<CR>', { desc = 'horizontal split' })
+
+-- orgainise imports
+vim.keymap.set("n", "<leader>oi", function()
+  vim.lsp.buf.code_action({
+    context = { only = { "source.organizeImports" } },
+    apply = true,
+  })
+end, { desc = "Organize Imports" })

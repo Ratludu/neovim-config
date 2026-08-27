@@ -2,7 +2,7 @@ vim.lsp.enable({
   "lua_ls",
   "ols",
   "gopls",
-  "pyright",
+  "pyrefly",
   "ruff",
   "clangd"
 })
