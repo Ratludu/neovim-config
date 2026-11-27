@@ -4,7 +4,8 @@ vim.lsp.enable({
   "gopls",
   "pyrefly",
   "ruff",
-  "clangd"
+  "clangd",
+  "zls"
 })
 
 vim.api.nvim_create_autocmd('LspAttach', {
